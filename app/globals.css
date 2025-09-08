@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Background pattern islami */
+.bg-pattern {
+  background-color: #fdfdfd;
+  background-image: url("https://www.transparenttextures.com/patterns/asfalt-dark.png");
+}
+
+body {
+  @apply text-gray-800;
+  font-family: 'Inter', sans-serif;
+}
